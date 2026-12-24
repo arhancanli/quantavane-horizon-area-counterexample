@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm,top=2cm,bottom=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\Ric}{\operatorname{Ric}}\newcommand{\Lap}{\Delta}\newcommand{\eps}{\varepsilon}\newcommand{\R}{\mathbb R}
+\emergencystretch=1.5em
+\title{\vspace{-1.7cm}The area inequality for two horizons with a positive cosmological constant fails also without further minimal surfaces}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{\vspace{-2mm}Preprint, version 1.0, 24 December 2026\vspace{-4mm}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the Schwarzschild--de Sitter solution the areas $A_b$ and $A_c$ of the black hole horizon and of the cosmological horizon satisfy $A_b+A_c+\sqrt{A_bA_c}=12\pi/\Lambda$. With matter one would expect at most $12\pi/\Lambda$. For time symmetric initial data this inequality is known to fail in general (Cruz, de Lima and Montenegro; Mittermeier). But in the known examples there are further minimal surfaces between the two horizons, or the region has another topology. Mittermeier asked on 8 December 2026 whether the inequality holds if there are none. We show that it does not. We construct smooth metrics on $S^2\times[0,1]$ with scalar curvature $R>2\Lambda$ everywhere such that one boundary sphere is a strictly stable minimal surface, the other one is totally geodesic with Morse index one, the interior contains no closed minimal surface, and $A_b+A_c+\sqrt{A_bA_c}>12\pi/\Lambda$. The metrics are conformal to a part of a round hemisphere. A small black hole of mass $m$ lies far from the centre, and matter on the other side keeps the balance. The excess is of first order in $m$: a mass at the angle $\theta$ from the centre lowers $A_c$ only in proportion to $\cos\theta$, but $\sqrt{A_bA_c}$ does not depend on $\theta$. The proof is explicit; other minimal surfaces are excluded by the maximum principle with round spheres. In these examples $A_b+A_c<12\pi/\Lambda$. The result is about initial data only. It says nothing about states in equilibrium, for which the inequality is open in general.
+\end{abstract}
+
+\section{The question and the answer}
+\paragraph{Earlier work.} Let $\Lambda>0$. A time symmetric slice of a spacetime with nonnegative energy density has scalar curvature $R\ge2\Lambda$, and its horizons are minimal surfaces. A stable minimal sphere then has area at most $4\pi/\Lambda$ (\emph{Hayward, Shiromizu and Nakao} \cite{HSN}, after \emph{Shiromizu, Nakao, Kodama and Maeda} \cite{SNKM}), and one of Morse index one has area at most $12\pi/\Lambda$ (\emph{Marques and Neves} \cite[Appendix~A]{MN}). For two horizons the natural inequality is
+\begin{equation}\tag{A}\label{A} A_b+A_c+\sqrt{A_bA_c}\ \le\ \frac{12\pi}\Lambda .\end{equation}
+The Schwarzschild--de Sitter solutions satisfy it with equality. \emph{Maeda, Koike, Narita and Ishibashi} \cite{MKNI} derived it for event horizons, with strong assumptions on the future. \emph{Mittermeier} \cite[Theorem~1.1]{Mi} proved it on one slice in spherical symmetry, under the dominant energy condition, if all spheres strictly between the two are untrapped.
+
+For time symmetric data without symmetry \eqref{A} fails in general, and this is not our result. \emph{Cruz, de Lima and Montenegro} \cite{CLM} changed the metric between the two horizons of Schwarzschild--de Sitter data without changing the horizons, and concluded that the Penrose inequality has no analogue for $\Lambda>0$. From their Theorem~2.1 Mittermeier \cite[Proposition~8.2(c)]{Mi} obtained data on $S^2\times[0,1]$ with $R>2\Lambda$ that violate \eqref{A}. There are two more examples in the same proposition: a spherically symmetric chain of horizons \cite[Proposition~8.2(d)]{Mi}, and data with a handle, from the construction of \emph{Sweeney} \cite{Sw} \cite[Proposition~8.2(e)]{Mi}. In each of them there is a further minimal surface between the two spheres (in the first one this is shown if the gluing region is thin), or the region is not a shell \cite[Remark~8.3]{Mi}. Mittermeier asks:
+\begin{quote} \textbf{Question 9.1} \cite{Mi}. Let $W$ be a shell $S^2\times[0,1]$ with a metric of scalar curvature $R\ge2\Lambda$. Let its boundary consist of a strictly stable minimal sphere $\Sigma_b$ and an unstable minimal sphere $\Sigma_c$, and let $W$ contain no further closed minimal surface. Does $A_b+A_c+\sqrt{A_bA_c}\le A_{\rm dS}$ hold?
+\end{quote}
+Here $A_{\rm dS}=12\pi/\Lambda$. The hypotheses are those under which \emph{Agostiniani, Borghini and Mazzieri} \cite[Theorem~1.9]{ABM} prove an inequality of Penrose type, with a mass that is defined by a potential. The answer to the question is no.
+
+\begin{theorem}\label{ts} Let $0<C<1$. There are $m_0>0$ and smooth metrics $g_m$, $0<m<m_0$, on $M=S^2\times[0,1]$ with scalar curvature $R>2\Lambda$ everywhere, such that:
+\begin{enumerate}\itemsep0pt
+\item[(i)] the two boundary spheres $b$ and $c$ are minimal; $b$ is strictly stable; $c$ is totally geodesic, has Morse index one, and has no Jacobi field;
+\item[(ii)] the interior of $M$ contains no closed minimal surface, embedded or immersed;
+\item[(iii)] for $\Lambda=3$ the areas are $A_b=16\pi m^2(1+o(1))$ and $A_c=4\pi-8\pi Cm+O(m^2)$.
+\end{enumerate}
+Hence for small $m$
+\[A_b+A_c+\sqrt{A_bA_c}=\frac{12\pi}\Lambda\bigl(1+2(1-C)m+o(m)\bigr)>\frac{12\pi}\Lambda ,\qquad A_b+A_c<\frac{12\pi}\Lambda .\]
+\end{theorem}
+
+\paragraph{Why it is true.} In empty de Sitter space the slice is a round hemisphere, with radius $1$ if $\Lambda=3$, and the lapse of the static patch is $x_4=\cos\theta$, where $\theta$ is the distance from the centre. To first order, a mass $m$ at the angle $\theta$ lowers the area of the equator $c$ by $8\pi m\cos\theta$: the lapse is the redshift factor. A black hole at the centre has the full effect. This is Schwarzschild--de Sitter space, and there the loss $8\pi m$ is exactly compensated by $\sqrt{A_bA_c}\approx8\pi m$. If the hole is far from the centre, the loss is smaller and $\sqrt{A_bA_c}$ is the same. A single hole at such a place would fall towards $c$. In the data this appears as an obstruction: the equation $(\Lap+3)G=-\mu$ for a mass density $\mu$ has a solution on $S^3$ only if $\mu$ is orthogonal to the linear functions. But the condition $R\ge2\Lambda$ allows a counterweight of ordinary matter on the other side, which costs little area if it is also far from the centre. In our examples the hole and the counterweight both lie at the angle $\theta$. The loss is then about $16\pi m\cos\theta$, and it is smaller than $8\pi m$ if $\theta>60^\circ$. Time symmetric data do not ask whether this arrangement can stay at rest.
+
+\paragraph{What is not claimed.} The theorem is a statement about initial data. It says nothing about static or stationary states. For these see Section~\ref{rem}(a). It says nothing about the areas of event horizons, and it does not contradict \cite{MKNI}. That \eqref{A} can fail for time symmetric data was known, as described above; what we add is property (ii), together with (i). Mittermeier's chain of horizons has (i), but not (ii).
+
+\section{The metrics}\label{metrics}
+We scale to $\Lambda=3$, so $2\Lambda=6$ and $12\pi/\Lambda=4\pi$. Let $g_0$ be the round metric of the unit sphere $S^3\subset\R^4$ with coordinates $x_1,\dots,x_4$ and Laplacian $\Lap$, let $H=\{x_4\ge0\}$, $c=\{x_4=0\}$, and let $e_1,\dots,e_4$ be the standard basis. Choose $\eps\in(0,C/2)$ and put $\cos\theta=\frac C2-\eps$. So $\frac\pi3<\theta<\frac\pi2$ and
+\begin{equation}\label{C} C=2\cos\theta+2\eps .\end{equation}
+Let $p=(\sin\theta,0,0,\cos\theta)$ and $q=(-\sin\theta,0,0,\cos\theta)$, both in $H$. Their mirror images in $x_4$ are $-q$ and $-p$.
+
+\paragraph{The function $u$.} Let $u(r)=\dfrac{\cos2r}{2\sin r}$ for $0<r<\pi$. As functions of the distance $r$ from a point of $S^3$, $u$ and $\cos r$ satisfy $(\Lap+3)f=0$, because $\Lap(F/\sin r)=(F''+F)/\sin r$. Near $r=0$ we have $u=\frac1{2r}+O(r)$, and $u(\pi-r)=u(r)$. So for a point $z$
+\[-(\Lap+3)\,u(d(\cdot,z))=2\pi(\delta_z+\delta_{-z}) .\]
+
+\begin{lemma}\label{smooth} Let $0<r_0<\frac\pi2$, and let $\rho\ge0$ be a smooth radial function around a point $z$ with support in the open ball $B_{r_0}(z)$ and with $\int\rho\cos d(\cdot,z)=2\pi$. There is a smooth radial function $\hat u$ on $B_{r_0}(z)$ with $-(\Lap+3)\hat u=\rho$ that is equal to $u(d(\cdot,z))$ near the boundary of the ball.
+\end{lemma}
+\begin{proof} Put $B_r=B_r(z)$ and $\hat u(r)=\frac1{2\pi}\bigl(u(r)\int_{B_r}\rho\cos d+\cos r\int_{B_{r_0}\setminus B_r}\rho\,u(d)\bigr)$. The derivatives of the two integrals cancel in $\hat u'$. Since $u'\cos r+u\sin r=-\frac1{2\sin^2r}$, we get $\hat u''+2\cot r\,\hat u'+3\hat u=-\rho$. At the centre $\hat u$ is bounded, so it is a smooth solution there. Near the boundary the second integral is $0$ and the first is $2\pi$.\end{proof}
+
+\paragraph{The potential $G$.} Let $r_0<\frac\pi2-\theta$ and $\rho$ as in the lemma. For a point $z$ let $U_z$ be the smooth function on $S^3\setminus\{z\}$ that is $u(d(\cdot,z))$ outside $B_{r_0}(-z)$ and $\hat u(d(\cdot,-z))$ in this ball: the second pole is smeared out. Put
+\[G=U_p+U_{-q}-\eps .\]
+$G$ is smooth on $S^3$ without the points $p$ and $-q$, and even in $x_4$. With $\rho_z(x)=\rho(d(x,z))$ we have
+\begin{equation}\label{mu} -(\Lap+3)G=\mu:=2\pi(\delta_p+\delta_{-q})+\rho_{-p}+\rho_q+3\eps .\end{equation}
+In $H$ this is the hole at $p$, the counterweight around $q$, and a small constant.
+
+\paragraph{The metrics.} Let $d$ be the distance to $\{p,-q\}$. Choose $\eta\in(0,\frac12]$ with $\theta+\eta<\frac\pi2$, then $\delta$ with $0<2\delta<\eta$, and a smooth cutoff function $\chi$ of $d$ with values in $[0,1]$, $\chi=1$ for $d\le\delta$ and $\chi=0$ for $d\ge2\delta$. Let
+\begin{equation}\label{gm} g_m=\psi^4g_0,\qquad\psi=1+\phi,\qquad\phi=mG+a\,m^2\chi\log\tfrac1d,\qquad a=252,\qquad\text{on }\{d\ge\tfrac m4\}.\end{equation}
+The pole of $G$ makes the hole, the constant $\eps$ and the logarithm make $R>6$: the logarithm near the hole, where the quadratic terms are of size $m^2/d^2$, and $\eps$ elsewhere. In the following $K$ denotes constants that may change from line to line; they do not depend on $m$.
+
+\begin{lemma}\label{curv} Let $a=252$. For all small $m$ the metric $g_m$ is defined on $\{d\ge m/4\}$ and has scalar curvature $R>6$ there.
+\end{lemma}
+\begin{proof} We have $R=\psi^{-5}(-8\Lap\psi+6\psi)$. So for $\psi>0$ the condition $R>6$ is equivalent to
+\begin{equation}\label{ineq} -(\Lap+3)\phi>\tfrac34N(\phi),\qquad N(\phi)=(1+\phi)^5-1-5\phi=10\phi^2+10\phi^3+5\phi^4+\phi^5 .\end{equation}
+Let $K_0$ be the supremum of $\bigl|G-\frac1{2d}\bigr|$ on $S^3\setminus\{p,-q\}$. It is finite, since $u(r)-\frac1{2r}$ is bounded near $0$. For $d\ge m/4$ we have $\frac m{2d}\le2$, so
+\[-mK_0\ \le\ \phi\ \le\ 2+mK_0+a\,m^2\log\tfrac4m .\]
+For small $m$ this gives $\psi>0$ and $|\phi|\le3$, and then $N(\phi)\le(10+30+45+27)\phi^2=112\,\phi^2$. We compare the two sides of \eqref{ineq} in three regions.
+
+\emph{Near the hole, $\frac m4\le d\le\delta$.} Here $\chi=1$ and $|\phi|\le\frac m{2d}+mK_0+am^2\log\frac1d$. By $(x+y+z)^2\le3(x^2+y^2+z^2)$ the right side is at most
+\[84\,\phi^2\ \le\ 63\,\frac{m^2}{d^2}+252\,K_0^2m^2+252\,a^2m^4\log^2d .\]
+For the left side we use $\delta<\frac14$. So $d\cot d\ge\frac34$ and $\Lap\log d=(2d\cot d-1)/d^2\ge\frac1{2d^2}$. Moreover $\frac1{4d^2}+2\ge3\log\frac1d$ for all $d>0$. With \eqref{mu} the left side is at least
+\[3\eps m+a\,m^2\Bigl(\frac1{2d^2}-3\log\frac1d\Bigr)\ \ge\ 3\eps m+a\,m^2\Bigl(\frac1{4d^2}-2\Bigr)=3\eps m+63\,\frac{m^2}{d^2}-504\,m^2 .\]
+The terms $63\,m^2/d^2$ cancel. The difference of the two sides is at least
+\[m\bigl(3\eps-504\,m-252\,K_0^2m-252\,a^2m^3\log^2\tfrac m4\bigr),\]
+which is positive for small $m$.
+
+\emph{The cutoff zone, $\delta\le d\le2\delta$.} Let $K_\chi$ be the maximum of $|(\Lap+3)(\chi\log\frac1d)|$ there. The left side is at least $3\eps m-aK_\chi m^2$. The right side is at most $84\,\phi^2$ with $|\phi|\le m\bigl(\frac1{2\delta}+K_0\bigr)+am^2\log\frac1\delta$, so it is $O(m^2)$.
+
+\emph{The rest, $d\ge2\delta$}, with the smeared poles. Here $\phi=mG$ and $|G|\le\frac1{4\delta}+K_0$. The left side is $m(\rho_{-p}+\rho_q+3\eps)\ge3\eps m$, and the right side is at most $84\,m^2\bigl(\frac1{4\delta}+K_0\bigr)^2$.\end{proof}
+
+\section{The two horizons}
+\paragraph{The horizon $c$.} The reflection in $x_4$ is an isometry of $g_m$, and $c$ is its fixed set. So $c$ is totally geodesic. For a unit vector $e$ let $S_e=\{x\cdot e=0\}$ be the great sphere with normal $e$, and suppose that it does not meet the points $p,-q$. Green's formula on $\{x\cdot e>0\}$ with the function $x\cdot e$, whose outward normal derivative on $S_e$ is $-1$, gives
+\begin{equation}\label{green} \int_{S_e}G=\int_{\{x\cdot e>0\}}(x\cdot e)\,(\Lap+3)G=-\int_{\{x\cdot e>0\}}(x\cdot e)\,d\mu .\end{equation}
+For $e$ near $e_4$ the point $p$ and the ball $B_{r_0}(q)$ lie on the positive side, $-q$ and the ball $B_{r_0}(-p)$ on the negative side. The mean of $x\cdot e$ over a sphere of radius $r$ around $q$ is $\cos r\;q\cdot e$. So $\int\rho_q\,(x\cdot e)=2\pi\,q\cdot e$. Also $\int_{\{x\cdot e>0\}}x\cdot e=\frac{4\pi}3$, and $p+q=2\cos\theta\,e_4$. Hence
+\begin{equation}\label{I} \int_{S_e}G=-2\pi(p+q)\cdot e-4\pi\eps=-4\pi\cos\theta\;e\cdot e_4-4\pi\eps .\end{equation}
+For $e=e_4$ this is $-2\pi C$ by \eqref{C}. On $c$ we have $\psi=1+mG$, so $A_c=\int_c(1+mG)^4=4\pi-8\pi Cm+O(m^2)$.
+
+\paragraph{The horizon $b$.} In the coordinates $y=(\text{normal coordinates of }g_0\text{ at }p)/m$ the metrics $m^{-2}g_m$ converge on $\{\frac14\le|y|\le4\}$, with all derivatives, to $(1+\frac1{2|y|})^4|dy|^2$. This is the Schwarzschild metric of mass $1$. Its horizon $|y|=\frac12$ is a totally geodesic round sphere of radius $2$ and area $16\pi$. Since $R=0$ there, the Gauss equation gives $\Ric(\nu,\nu)=-\frac14$, and the Jacobi operator is $-\Lap+\frac14$, which is positive. By the implicit function theorem $g_m$ has for small $m$ a minimal sphere $b$ near it, which is strictly stable, with $A_b=16\pi m^2(1+o(1))$. Let $M$ be the part of $H$ outside $b$. It is diffeomorphic to $S^2\times[0,1]$ and lies in $\{d>m/4\}$, so $R>6$ on $M$.
+
+\paragraph{The areas.} We get $\sqrt{A_bA_c}=8\pi m+o(m)$ and $A_b=O(m^2)$. So $A_b+A_c+\sqrt{A_bA_c}=4\pi\bigl(1+2(1-C)m+o(m)\bigr)$, and $A_b+A_c=4\pi(1-2Cm+o(m))<4\pi$. This is (iii) and the last statement of the theorem.
+
+\paragraph{The index of $c$.} Let $Q_m$ be the second variation of the $g_m$-area at $c$, as a quadratic form of the normal speed $f\in H^1(c)$. For $m=0$ it is $Q_0(f)=\int_c|\nabla f|^2-2f^2$. It is $-8\pi$ on $f=1$, vanishes on the restrictions of the linear functions, and satisfies $Q_0(f)\ge c_0\|f\|_{H^1}^2$ on the closed span $Y$ of the spherical harmonics of degree at least $2$. Moreover $Q_m-Q_0=O(m)$ as a form on $H^1$. We have to show that $Q_m$ is positive in the three directions where $Q_0$ vanishes.
+
+Let $v\perp e_4$ be a vector with $|v|=1$ and $e(s)=\cos s\,e_4+\sin s\,v$. By \eqref{I} the area of $S_{e(s)}$ is
+\[\int_{S_{e(s)}}(1+mG)^4=4\pi-16\pi m(\cos\theta\cos s+\eps)+O(m^2),\]
+where the last term is $O(m^2)$ together with its derivatives in $s$. Because $c$ is minimal, the second derivative at $s=0$ is $Q_m(f_v)$, where $f_v$ is the normal speed of this family. So
+\[Q_m(f_v)=16\pi m\cos\theta+O(m^2),\qquad f_v=\pm\psi^2\,v\cdot x=\pm v\cdot x+O(m).\]
+Let $W_m$ be the three-dimensional space of the functions $\psi^2\,v\cdot x$, $v\perp e_4$. For $w\in W_m$ and $h\in Y$ the mixed term $Q_m(w,h)$ is at most $c_2m\|w\|\|h\|$, since $Q_0(v\cdot x,h)=0$. So
+\[Q_m(w+h)\ \ge\ c_1m\|w\|^2-2c_2m\|w\|\|h\|+\tfrac{c_0}2\|h\|^2\ >\ 0\]
+for small $m$ and $w+h\ne0$, with norms in $H^1$. The space $W_m+Y$ has codimension one, and $Q_m(1)<0$. So the index of $c$ is one, and $Q_m$ has no kernel. This proves (i).
+
+\section{There is no other closed minimal surface}
+Let $F$ be a closed minimal surface, embedded or immersed, in the interior of $M$. For a unit normal $\nu$ of $g_0$ and the mean curvatures $H_0$, $H_g$ (divergence of the normal) with respect to $g_0$ and $g_m$ we have
+\begin{equation}\label{H} H_g=\psi^{-2}\bigl(H_0+4\,\partial_\nu\log\psi\bigr).\end{equation}
+\emph{Comparison.} Let $B$ be a region with smooth boundary and with $H_g>0$ on $\partial B$ for the outward normal. If $F$ lies in $\overline B$, it does not touch $\partial B$: at a point of contact the mean curvature of $F$ for the same normal would be at least that of $\partial B$, so positive. We use this for families of regions that shrink from $H$ to $b$. Recall that $\psi-1$ is $O(m)$ in $C^2$ on $\{d\ge\eta\}$.
+
+\emph{Step 1: $F\subset\{x_4>t_1\}$ with $t_1=\cos(\theta+\eta)$.} Let $B=\{x_4\ge t\}$ with $0<t\le t_1$. Its boundary has distance at least $\eta$ from $p$, and $H_0=2t(1-t^2)^{-1/2}\ge2t$. Since $\psi$ is even in $x_4$, its normal derivative vanishes at $t=0$, so $|\partial_\nu\psi|\le Kmt$. Hence $H_g>0$ for small $m$, uniformly in $t$. Let $t$ be the minimum of $x_4$ on $F$; it is positive, since $F$ does not meet $c$. If $t\le t_1$, then $F$ lies in $B$ and touches $\partial B$, a contradiction.
+
+\emph{Step 2: $F\subset\{d<\eta\}$.} For $0\le s\le1$ let $B_s$ be the round ball of radius $(1-s)\theta+\eta$ around the point at distance $s\theta$ from $e_4$ on the shortest geodesic from $e_4$ to $p$. Here $B_0=\{x_4\ge t_1\}$ and $B_1$ is the ball of radius $\eta$ around $p$. The balls shrink when $s$ increases. The point $p$ has distance $\eta$ from each $\partial B_s$, and $H_0\ge2\cot(\theta+\eta)>0$. So $H_g>0$ on all $\partial B_s$ for small $m$. If $F$ did not lie in the interior of $B_1$, it would touch $\partial B_s$ from inside for some $s$.
+
+\emph{Step 3: $F\subset\{d<2m\}$.} Let $B=\{d\le r\}$, $2m\le r\le\eta$. Since $r\cot r\ge\frac34$ for $r\le\frac12$, $H_0=2\cot r\ge\frac3{2r}$. Moreover $\psi\ge1-Km$ and $\partial_r\psi\ge-\frac m{2r^2}-Km-\frac{Km^2}r$. So
+\[\psi^2H_g\ \ge\ \frac3{2r}-(1+Km)\Bigl(\frac{2m}{r^2}+Km+\frac{Km^2}r\Bigr)\ \ge\ \frac1r\Bigl(\frac12-Km\Bigr)-Km\ >\ 0,\]
+because $2m/r^2\le1/r$. This excludes contact for all these $r$.
+
+\emph{Step 4: the end.} We are in the region between $b$ and $|y|=2$, where $m^{-2}g_m$ is close to the Schwarzschild metric. There the spheres $|y|=s$ have mean curvature $\bigl(1+\frac1{2s}\bigr)^{-2}\frac2s\cdot\frac{2s-1}{2s+1}>0$ for $s>\frac12$. Let $f_1>0$ be the first eigenfunction of the Jacobi operator of $b$ and $\lambda_1>0$ its eigenvalue, which is near $\frac14$ in this scale. The normal graphs over $b$ with height $\tau f_1$ on the outer side have mean curvature $\tau\lambda_1f_1+O(\tau^2)$. This is positive for $0<\tau\le\tau_0$, with $\tau_0$ independent of $m$. For small $m$ these graphs cover the points outside $b$ with $|y|\le\frac12+\kappa$ for some $\kappa>0$, and the spheres $\frac12+\kappa\le|y|\le2$ have $H_g>0$. So the two families cover the whole region, and $F$ would touch one of the surfaces from inside. This contradiction proves (ii) and Theorem~\ref{ts}.\qed
+
+\begin{remark} By the strong maximum principle $b$ and $c$ are the only connected closed minimal surfaces in $M$, boundary included. So $b$ is outermost seen from $c$. A surface of least area in the homology class of $b$ exists in $M$, and its components are minimal; since $A_b<A_c$, it is $b$.
+\end{remark}
+
+\section{Remarks}\label{rem}
+\paragraph{(a) What survives.} Under the hypotheses of the question, with $c$ of index one, the bounds for single surfaces give $A_b\le4\pi/\Lambda$ and $A_c\le12\pi/\Lambda$, and $A_b<A_c$. In our examples also $A_b+A_c<12\pi/\Lambda$. We do not know whether this holds for all such data with $c$ of index one. If $c$ may have a higher index, it probably does not: \emph{Brendle, Marques and Neves} \cite[Corollary~6]{BMN} have metrics on the hemisphere with $R>6$ whose boundary is totally geodesic and round of area exactly $4\pi$, and a small neck could be added by the methods of \cite{Sw}. We have not examined whether further minimal surfaces can be avoided there.
+
+In equilibrium more is true. If the state is static, or rotates with the $(t,\varphi)$ reflection symmetry, if the matter obeys the null energy condition, the energy density is nonnegative at the horizons, and the slice between the two nondegenerate horizons is compact, orientable and smooth, then $A_b+A_c<12\pi/\Lambda$ \cite[version 3.0, Theorem~A]{Ca}. The stronger inequality \eqref{A} is open for such states in general. Theorem~\ref{ts} does not decide it. It only shows that a proof has to use the equilibrium, and not only $R\ge2\Lambda$ and the minimal surfaces.
+
+\paragraph{(b) Inverse mean curvature flow.} For $r_b<r_c$, $A=4\pi r^2$, \eqref{A} says that the Hawking mass $\frac r2(1-\frac\Lambda3r^2)$ of $b$ is not larger than that of $c$. Mittermeier discusses the weak inverse mean curvature flow from $b$ with $c$ as an obstacle. The Hawking mass does not decrease as long as the flow is connected and has not reached $c$, and Mittermeier names a monotonicity theorem that reaches $c$ as one of the possible missing steps \cite[Section~9]{Mi}. Under the hypotheses of the question alone there is no such theorem, since in our examples the mass at $c$ is smaller than the mass at $b$. In \cite[Theorem~1.9]{ABM} the mass at $b$ is bounded by a mass $m^{(1)}$ of the shell. So in our examples $m^{(1)}$ is larger than the Hawking mass of $c$. Mittermeier noticed that this can happen, in deformations of Schwarzschild--de Sitter data in which \eqref{A} is an equality, if they are small enough and leave a fixed collar of each horizon unchanged.
+
+\paragraph{(c) Rotational symmetry.} The asymmetry of the examples is necessary. For rotationally symmetric metrics on $S^2\times[0,1]$ without further minimal surfaces the radius $r$ is monotone, and \eqref{A} is the time symmetric case of Mittermeier's Theorem~1.1. The argument needs a little less:
+\begin{proposition} Let $g=ds^2+r(s)^2g_{S^2}$ on $S^2\times[s_b,s_c]$ with $R\ge2\Lambda$, $r'=0$ at both ends, $r_b=r(s_b)$, $r_c=r(s_c)$, and $r\ge r_b$ everywhere. Then \eqref{A} holds.
+\end{proposition}
+\begin{proof} Let $\Lambda=3$ and $\mu(x)=\frac12(x-x^3)$. This function increases on $[0,3^{-1/2}]$ and decreases afterwards. If $r_c^2\le\frac13$, then $r_b\le r_c$ gives $r_b^2+r_c^2+r_br_c\le1$. Let $r_c^2>\frac13$. The mass $\frac r2(1-r'^2-r^2)$ has the derivative $\frac14r^2r'(R-6)$. At $s_c$ we have $R=-4r''/r+2/r^2\ge6$, so $r''<0$, and $r'>0$ just before $s_c$. Let $(t,s_c)$ be the largest such interval with $r'>0$, and $r_1=r(t)<r_c$. Then $r'(t)=0$ and $\mu(r_1)\le\mu(r_c)$. If $\mu(r_c)<\mu(r_b)$, then $\mu(r_1)<\mu(r_b)$ and $r_1\ge r_b$, so $r_1>3^{-1/2}$. But then $r_1<r_c$ gives $\mu(r_1)>\mu(r_c)$, a contradiction. So $0\le2\bigl(\mu(r_c)-\mu(r_b)\bigr)=(r_c-r_b)(1-r_b^2-r_c^2-r_br_c)$ with $r_b<r_c$.\end{proof}
+Without the condition $r\ge r_b$ \eqref{A} fails, by Mittermeier's chain of horizons.
+
+\section{Search, program, status}
+\paragraph{Search (24 December 2026).} We have not found an earlier answer to Question~9.1. We looked at the papers citing \cite{ABM} and \cite{CLM} in OpenAlex and INSPIRE, and in INSPIRE at those citing Gibbons' paper hep-th/9809167 on horizon areas and inverse mean curvature flow, \cite{HSN}, and the preprint arXiv:2611.32478; at the titles of the arXiv lists of November and December 2026 in math.DG, gr-qc and hep-th; at the titles registered with DataCite since September 2026 (Zenodo, ResearchGate and others) for the words Penrose inequality, Hawking mass, minimal sphere, scalar curvature, and horizons with a cosmological constant; and at repositories, branches, pull requests and issues on GitHub for similar words. Mostly only titles were read. The list of papers citing \cite{MKNI} did not load, INSPIRE did not find \cite{BMN} and \cite{Sw} by number, and HAL, OSF, zbMATH, MathSciNet, MathOverflow and hexagonmath.org were not searched. The question is sixteen days old, and other answers may exist or be in preparation. Superposing solutions with poles on the round three-sphere is a standard way to write time symmetric data with several masses (\emph{Clifton, Rosquist and Tavakol} \cite{CRT}, after \emph{Brill and Lindquist} \cite{BL}). Here only an inequality has to be solved, and this makes the closed formulas possible.
+
+\paragraph{Program.} The program \texttt{verify.py} in the repository of this paper tests the formulas and inequalities at the example $\theta=75^\circ$, $\eps=0.05$, $C=0.6176$, for four values of $m$ from $5\cdot10^{-7}$ down to $10^{-9}$ (for $m=10^{-6}$ the curvature condition fails in the cutoff zone, with $a=252$ and $\delta=0.095$): the function $G$, the inequality \eqref{ineq} in each region of the proof of Lemma~\ref{curv}, \eqref{I}, the areas of $b$ and $c$, the second variation of $c$, and the sign of \eqref{H} on the families of Section~4. It has controls that must fail. In the program the density $\rho$ is only once and the cutoff function only twice continuously differentiable. It uses floating-point numbers at sample points and is a test, not a part of the proof.
+
+\paragraph{Status.} AI tools were used for assistance in all parts of this work: finding and writing the proof, the program, the literature search, the internal checks and the text. The author takes responsibility for the content. The paper has not been peer reviewed, and nobody outside the project has checked it. The proof has not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\itemsep1pt
+\bibitem{ABM} V.~Agostiniani, S.~Borghini, L.~Mazzieri, Mass-type invariants in the presence of a cosmological constant, arXiv:2603.01543.
+\bibitem{BMN} S.~Brendle, F.~C.~Marques, A.~Neves, Deformations of the hemisphere that increase scalar curvature, Invent.\ Math.\ 185 (2011) 175--197, arXiv:1004.3088.
+\bibitem{BL} D.~R.~Brill, R.~W.~Lindquist, Interaction energy in geometrostatics, Phys.\ Rev.\ 131 (1963) 471--476.
+\bibitem{Ca} A.~Canli, Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant, preprint, version 3.0, 24 December 2026, \url{https://github.com/arhancanli/quantavane-horizon-area-bound}.
+\bibitem{CRT} T.~Clifton, K.~Rosquist, R.~Tavakol, An exact quantification of backreaction in relativistic cosmology, Phys.\ Rev.\ D 86 (2012) 043506, arXiv:1203.6478.
+\bibitem{CLM} C.~T.~Cruz, L.~L.~de Lima, J.~F.~Montenegro, Deforming the scalar curvature of the de Sitter--Schwarzschild space, J.\ Geom.\ Anal.\ 28 (2018) 473--491, arXiv:1411.1600.
+\bibitem{HSN} S.~A.~Hayward, T.~Shiromizu, K.~Nakao, A cosmological constant limits the size of black holes, Phys.\ Rev.\ D 49 (1994) 5080--5085, arXiv:gr-qc/9309004.
+\bibitem{MKNI} K.~Maeda, T.~Koike, M.~Narita, A.~Ishibashi, Upper bound for entropy in asymptotically de Sitter space-time, Phys.\ Rev.\ D 57 (1998) 3503--3508, arXiv:gr-qc/9712029.
+\bibitem{MN} F.~C.~Marques, A.~Neves, Rigidity of min-max minimal spheres in three-manifolds, Duke Math.\ J.\ 161 (2012) 2725--2752, arXiv:1105.4632.
+\bibitem{Mi} R.~A.~Mittermeier, Matter between the horizons: an exact area identity for black holes in de Sitter space, Zenodo, 8 December 2026, \url{https://doi.org/10.5281/zenodo.24971805}.
+\bibitem{SNKM} T.~Shiromizu, K.~Nakao, H.~Kodama, K.~Maeda, Can large black holes collide in de Sitter space-time? An inflationary scenario of an inhomogeneous universe, Phys.\ Rev.\ D 47 (1993) R3099--R3102.
+\bibitem{Sw} P.~Sweeney Jr., New counterexamples to Min-Oo's conjecture via tunnels, arXiv:2308.03184.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this result or the program, please cite it as below."
+title: "The area inequality for two horizons with a positive cosmological constant fails also without further minimal surfaces"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-horizon-area-counterexample"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "The area inequality for two horizons with a positive cosmological constant fails also without further minimal surfaces"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-horizon-area-counterexample"
